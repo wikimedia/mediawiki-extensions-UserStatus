@@ -1,14 +1,48 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"userstatus-desc": "ورتݨ آلا پروفائلاں تے نیٹ ورک ورقیاں تے سماجی حالت تازہ کاریاں",
+	"userstatus-network-thoughts": "$1 خیالات",
+	"userstatus-back-to-network": "&lt; نیٹ ورک تے واپس",
+	"userstatus-showing-thoughts": "{{PLURAL:$2|ہک خیال ݙکھاوݨ|$3 خیالات وچوں $1 - $2 ݙکھاوݨ}}۔",
 	"userstatus-prev": "پچھلا",
 	"userstatus-next": "اڳلا",
 	"userstatus-btn-add": "جوڑو",
+	"userstatus-view-all-updates": "$1 دیاں ساریاں تازہ کاریاں ݙیکھو",
 	"userstatus-delete": "مٹاؤ",
 	"userstatus-ago": "$1 پہلے",
+	"userstatus-time-days": "{{PLURAL:$1|ہک ݙین٘ہ|$1 ݙین٘ہ}}",
+	"userstatus-time-hours": "{{PLURAL:$1|ہک گھنٹہ|$1 گھنٹے}}",
+	"userstatus-time-minutes": "{{PLURAL:$1|ہک منٹ|$1 منٹ}}",
+	"userstatus-time-seconds": "{{PLURAL:$1|ہک سیکنڈ|$1 سیکنڈ}}",
+	"userstatus-no-updates": "کوئی تازہ کاری کائنی",
+	"userstatus-woops": "اوہو!",
+	"userstatus-no-user": "جیڑھے ورتݨ آلے کوں تساں ݙیکھݨ دی کوشش کریندے او او موجود کائنی۔",
 	"userstatus-your-thoughts": "تہاݙے خیال",
-	"userstatus-agree": "متفق"
+	"userstatus-user-thoughts": "$1 دے خیالات",
+	"userstatus-user-profile": "〈 $1 دا پروفائل ݙیکھو",
+	"userstatus-back-your-profile": "〈 اپݨے پروفائل تے واپس",
+	"userstatus-back-user-profile": "$1 دے پروفائل تے واپس",
+	"userstatus-all-team-updates": "$1 دیاں ساریاں تازہ کاریاں",
+	"userstatus-num-agree": "{{PLURAL:$1|ہک بندہ متفق ہے|$1 بندے متفق ہن}}",
+	"userstatus-agree": "متفق",
+	"userstatus-see-who-agrees": "ݙیکھو ٻیا کون متفق ہے",
+	"userstatus-invalid-link": "غلط لنک",
+	"userstatus-who-agrees": "کون متفق ہے",
+	"userstatus-nobody-agrees": "کوئی وی ایں خیال نال متفق کائنی",
+	"userstatus-no-new-thoughts": "کوئی نواں خیال کائنی۔ ہک شامل کرو!",
+	"userstatus-just-added": "حال ای شامل کیتا ڳیا",
+	"userstatus-confirm-delete": "کیا تساں واقعی اے خیال مٹاوݨ چاہندے او؟",
+	"userstatus-delete-page-title": "خیال مٹاؤ",
+	"userstatus-delete-success": "خیال کامیابی نال مٹایا ڳیا!",
+	"userstatus-confirm-vote": "کیا تساں واقعی ایں خیال نال متفق تھیوݨ چاہندے او؟",
+	"userstatus-vote": "ووٹ",
+	"userstatus-vote-page-title": "ہک خیال کیتے ووٹ ݙیو",
+	"userstatus-vote-success": "تساں ایں خیال کیتے کامیابی نال ووٹ ݙتا ہے۔",
+	"action-delete-status-updates": "ورتن آلیاں دیاں حیثیت تازہ کاریاں مٹاؤ",
+	"right-delete-status-updates": "ورتن آلیاں دیاں حیثیت تازہ کاریاں مٹاوو"
 }

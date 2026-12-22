@@ -1,0 +1,15 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"apihelp-userstatus-summary": "سماجی حیثیت پیغاماں سنبھالݨ کیتے API",
+	"apihelp-userstatus-param-what": "کیا کرݨا ہے؟ فعل + موضوع، یعنی نیٹ ورک صفحے تے حیثیت رلاوݨ کیتے addnetworkstatus، حیثیت پیغام مٹاوݨ کیتے deletestatus، وغیرہ۔",
+	"apihelp-userstatus-param-sportId": "کھیل دی ID",
+	"apihelp-userstatus-param-teamId": "کھیل ٹیم دی ID",
+	"apihelp-userstatus-param-text": "حیثیت تازہ کاری متن",
+	"apihelp-userstatus-param-count": "واپس تھئی فیڈ وچ اینیاں حیثیت تازہ کاریاں ݙکھاؤ",
+	"apihelp-userstatus-param-us_id": "حیثیت پیغام ID",
+	"apihelp-userstatus-param-vote": "حیثیت پیغام کوں \"upvote\" کرݨ کیتے 1، \"downvote\" کرݨ کیتے -1"
+}
